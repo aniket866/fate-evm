@@ -1,0 +1,4 @@
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+@chainlink/=lib/chainlink-brownie-contracts/
+@upgradeable/=lib/openzeppelin-contracts-upgradeable
+@upgradeable/safeAccount/=lib/openzeppelin-contracts-upgradeable
